@@ -1,0 +1,7 @@
+---
+# cPanel "Git Version Control" deployment: copies the built site (public/) into the web root.
+# In cPanel: Git Version Control > Manage > Pull or Deploy > "Update from Remote", then "Deploy HEAD Commit".
+deployment:
+  tasks:
+    - export DEPLOYPATH=$HOME/public_html/
+    - /bin/cp -R public/. $DEPLOYPATH
