@@ -529,4 +529,7 @@ $assetsOut = Join-Path $Out 'assets'
 if (-not (Test-Path $assetsOut)) { New-Item -ItemType Directory -Force $assetsOut | Out-Null }
 Copy-Item (Join-Path $Src 'assets\*') $assetsOut -Recurse -Force
 Copy-Item (Join-Path $Src 'assets\favicon.svg') (Join-Path $Out 'favicon.svg') -Force
+# Root-level files copied as-is (e.g. Google Search Console verification file)
+$staticDir = Join-Path $Src 'static'
+if (Test-Path $staticDir) { Copy-Item (Join-Path $staticDir '*') $Out -Recurse -Force }
 Write-Host "`nBuilt $($pages.Count) pages into $Out"
