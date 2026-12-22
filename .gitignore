@@ -1,0 +1,12 @@
+# Raw source images (originals; the site uses the WebP copies in src/assets/img)
+GravelMath Website Images/
+*.zip
+
+# OS / editor junk
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+
+# Temporary test pages
+public/_*.html
