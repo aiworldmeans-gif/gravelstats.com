@@ -2,7 +2,7 @@
 :root{
   --bg:#faf8f4;--surface:#ffffff;--ink:#1d2320;--muted:#5b6560;--line:#e4dfd6;
   --brand:#2f5a45;--brand-dark:#20402f;--brand-soft:#e8f0eb;
-  --accent:#c2621f;--accent-dark:#9f4f17;--accent-soft:#fbefe5;
+  --accent:#b0571b;--accent-dark:#8a4213;--accent-soft:#fbefe5;
   --panel:#1f2a24;--panel-ink:#eef3ef;
   --radius:12px;--shadow:0 1px 2px rgba(0,0,0,.05),0 6px 20px rgba(0,0,0,.06);
   --max:1180px;--read:760px;
@@ -150,7 +150,7 @@ caption{caption-side:bottom;text-align:left;padding:8px 14px;color:var(--muted);
 .stat small{display:block;font-size:.78rem;opacity:.75;text-transform:uppercase;letter-spacing:.04em;margin-top:2px}
 .stat i{display:block;font-style:normal;font-size:.85rem;color:#ffcf9e;margin-top:4px}
 .stat.hl{background:var(--accent);border-color:var(--accent)}
-.stat.hl i{color:#fff}
+.stat.hl i,.stat.hl small{color:#fff;opacity:1}
 .rows{list-style:none;padding:0;margin:0;font-size:.92rem}
 .rows li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px solid rgba(255,255,255,.1);margin:0}
 .rows li span:last-child{font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
@@ -263,8 +263,8 @@ a.img-card:hover{border-color:var(--brand);transform:translateY(-2px);color:var(
 /* ---------- Result actions: copy / print / share ---------- */
 .out-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:18px 0 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.14)}
 .oa-label{font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.65);margin-right:auto}
-.out-actions .oa.oa-main{background:#c2621f;border-color:#c2621f}
-.out-actions .oa.oa-main:hover,.out-actions .oa.oa-main[aria-expanded="true"]{background:#a9531a;border-color:#a9531a}
+.out-actions .oa.oa-main{background:var(--accent);border-color:var(--accent)}
+.out-actions .oa.oa-main:hover,.out-actions .oa.oa-main[aria-expanded="true"]{background:var(--accent-dark);border-color:var(--accent-dark)}
 .out-actions .oa{display:inline-flex;align-items:center;gap:7px;min-height:38px;padding:7px 13px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);color:#fff;font:inherit;font-size:.88rem;font-weight:600;cursor:pointer;transition:background .15s,border-color .15s}
 .out-actions .oa:hover,.out-actions .oa[aria-expanded="true"]{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.5)}
 .out-actions .oa:focus-visible{outline:2px solid #ffcf9e;outline-offset:2px}
